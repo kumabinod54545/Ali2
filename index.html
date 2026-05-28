@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alipay Top — Пополнение Alipay без сложностей</title>
+<meta name="description" content="Быстро и безопасно пополним ваш Alipay. Без китайских карт, без посредников.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{
+  --blue:#1677FF;
+  --blue2:#0958D9;
+  --blue-soft:#EBF3FF;
+  --bg:#F0F4FA;
+  --white:#FFFFFF;
+  --text:#0D1117;
+  --muted:#5C6370;
+  --border:#DDE3ED;
+  --accent:#00B96B;
+  --radius:16px;
+}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+
+/* ─── NAV ─── */
+header{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.nav{max-width:1080px;margin:0 auto;padding:0 1.5rem;height:62px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:1.2rem;font-weight:800;color:var(--blue);letter-spacing:-.3px}
+.logo span{color:var(--text)}
+.nav-tg{background:var(--blue);color:#fff;padding:.5rem 1.3rem;border-radius:8px;font-size:.85rem;font-weight:600;transition:background .15s}
+.nav-tg:hover{background:var(--blue2)}
+
+/* ─── HERO ─── */
+.hero{max-width:1080px;margin:0 auto;padding:5rem 1.5rem 3rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:var(--blue-soft);color:var(--blue);font-size:.78rem;font-weight:600;padding:.35rem .9rem;border-radius:100px;margin-bottom:1.25rem}
+.hero-eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--blue);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-size:3rem;font-weight:900;line-height:1.1;letter-spacing:-.5px;margin-bottom:1.1rem}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero-desc{color:var(--muted);font-size:1rem;line-height:1.75;margin-bottom:2rem;max-width:430px}
+.cta-group{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn-main{background:var(--blue);color:#fff;padding:.85rem 2rem;border-radius:10px;font-size:1rem;font-weight:700;display:inline-flex;align-items:center;gap:.5rem;transition:background .15s,transform .1s}
+.btn-main:hover{background:var(--blue2);transform:translateY(-1px)}
+.btn-ghost{border:1.5px solid var(--border);color:var(--text);padding:.85rem 1.75rem;border-radius:10px;font-size:1rem;font-weight:600;transition:border-color .15s}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
+.hero-img-wrap{position:relative}
+.hero-img-wrap img{border-radius:20px;width:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-float{position:absolute;bottom:-1rem;left:-1rem;background:#fff;border:1px solid var(--border);border-radius:12px;padding:.75rem 1.1rem;display:flex;align-items:center;gap:.75rem;box-shadow:0 4px 16px rgba(0,0,0,.07)}
+.hero-float .ico{font-size:1.5rem}
+.hero-float .ft{font-size:.78rem;color:var(--muted)}
+.hero-float .fv{font-size:.95rem;font-weight:700;color:var(--accent)}
+
+/* ─── STATS ─── */
+.stats-bar{background:var(--blue);margin:0}
+.stats-inner{max-width:1080px;margin:0 auto;padding:2.25rem 1.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat-num{font-size:1.8rem;font-weight:800;color:#fff}
+.stat-lbl{font-size:.78rem;color:rgba(255,255,255,.7);margin-top:.15rem}
+
+/* ─── HOW ─── */
+.section{max-width:1080px;margin:0 auto;padding:4rem 1.5rem}
+.section-tag{font-size:.78rem;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.6rem}
+.section-title{font-size:2rem;font-weight:800;margin-bottom:.5rem;letter-spacing:-.3px}
+.section-sub{color:var(--muted);font-size:.95rem;margin-bottom:2.5rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.step-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem}
+.step-n{font-size:2.5rem;font-weight:900;color:var(--blue-soft);line-height:1;margin-bottom:.75rem}
+.step-title{font-size:1rem;font-weight:700;margin-bottom:.4rem}
+.step-desc{font-size:.85rem;color:var(--muted);line-height:1.65}
+
+/* ─── WHY ─── */
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.why-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem;display:flex;gap:1rem;align-items:flex-start}
+.why-icon{font-size:1.75rem;flex-shrink:0;margin-top:.1rem}
+.why-title{font-size:1rem;font-weight:700;margin-bottom:.3rem}
+.why-desc{font-size:.85rem;color:var(--muted);line-height:1.65}
+
+/* ─── WHO ─── */
+.who-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.who-item{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;display:flex;align-items:center;gap:.85rem;font-size:.9rem;font-weight:500}
+.who-item .wi{font-size:1.4rem}
+
+/* ─── CTA BOTTOM ─── */
+.cta-block{background:var(--blue);border-radius:24px;max-width:1080px;margin:0 auto 4rem;padding:4rem 3rem;text-align:center}
+.cta-block h2{font-size:2.2rem;font-weight:900;color:#fff;margin-bottom:.75rem;letter-spacing:-.3px}
+.cta-block p{color:rgba(255,255,255,.75);font-size:1rem;margin-bottom:2rem}
+.btn-white{background:#fff;color:var(--blue);padding:.9rem 2.25rem;border-radius:10px;font-size:1rem;font-weight:700;display:inline-flex;align-items:center;gap:.5rem;transition:opacity .15s}
+.btn-white:hover{opacity:.9}
+
+/* ─── FOOTER ─── */
+footer{border-top:1px solid var(--border);background:var(--white)}
+.foot-inner{max-width:1080px;margin:0 auto;padding:2rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.foot-logo{font-size:1.1rem;font-weight:800;color:var(--blue)}
+.foot-logo span{color:var(--text)}
+.foot-info{font-size:.78rem;color:var(--muted);line-height:1.6}
+
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr;padding:3rem 1.25rem 2rem}
+  .hero h1{font-size:2.2rem}
+  .hero-img-wrap{display:none}
+  .stats-inner{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .why-grid,.who-grid{grid-template-columns:1fr}
+  .cta-block{padding:2.5rem 1.5rem}
+  .cta-block h2{font-size:1.6rem}
+  .foot-inner{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header>
+  <div class="nav">
+    <div class="logo">Alipay<span>Top</span></div>
+    <a href="https://t.me/AlipayExOrientbot" class="nav-tg">✈ Перейти в Telegram</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <div class="hero-eyebrow"><span class="dot"></span> Работаем 24/7</div>
+    <h1>Пополнение<br><em>Alipay</em><br>без сложностей</h1>
+    <p class="hero-desc">Быстро и безопасно пополним ваш баланс Alipay — без китайских банковских карт, без посредников и лишней бюрократии.</p>
+    <div class="cta-group">
+      <a href="https://t.me/AlipayExOrientbot" class="btn-main">✈ Написать в Telegram</a>
+      <a href="#how" class="btn-ghost">Как это работает</a>
+    </div>
+  </div>
+  <div class="hero-img-wrap">
+    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80" alt="Платежи Alipay" loading="lazy">
+    <div class="hero-float">
+      <span class="ico">⚡</span>
+      <div>
+        <div class="ft">Среднее время зачисления</div>
+        <div class="fv">15 минут</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div><div class="stat-num">9 386</div><div class="stat-lbl">Выполненных обменов</div></div>
+    <div><div class="stat-num">3 157</div><div class="stat-lbl">Довольных клиентов</div></div>
+    <div><div class="stat-num">15 мин</div><div class="stat-lbl">Среднее время</div></div>
+    <div><div class="stat-num">с 2016</div><div class="stat-lbl">Работаем на рынке</div></div>
+  </div>
+</div>
+
+<!-- HOW -->
+<div class="section" id="how">
+  <div class="section-tag">Схема работы</div>
+  <div class="section-title">Как это работает?</div>
+  <p class="section-sub">Всего три шага — и деньги на вашем Alipay</p>
+  <div class="steps">
+    <div class="step-card">
+      <div class="step-n">01</div>
+      <div class="step-title">Оставьте заявку</div>
+      <div class="step-desc">Напишите нам в Telegram или WhatsApp. Укажите сумму и ваш аккаунт Alipay — мы сразу ответим.</div>
+    </div>
+    <div class="step-card">
+      <div class="step-n">02</div>
+      <div class="step-title">Переведите средства</div>
+      <div class="step-desc">Мы согласуем курс и реквизиты. Вы переводите сумму удобным способом — без лишних шагов.</div>
+    </div>
+    <div class="step-card">
+      <div class="step-n">03</div>
+      <div class="step-title">Получите юани</div>
+      <div class="step-desc">В течение 15 минут средства поступают на ваш аккаунт Alipay. Уведомим вас о зачислении.</div>
+    </div>
+  </div>
+</div>
+
+<!-- WHY -->
+<div class="section" style="padding-top:0">
+  <div class="section-tag">Наши преимущества</div>
+  <div class="section-title">Почему выбирают нас</div>
+  <p class="section-sub">Работаем прозрачно и надёжно с 2016 года</p>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">⚡</div>
+      <div>
+        <div class="why-title">Быстрое зачисление</div>
+        <div class="why-desc">Средства поступают в кратчайшие сроки — без ожиданий и ручной обработки неделями.</div>
+      </div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">💎</div>
+      <div>
+        <div class="why-title">Прозрачные условия</div>
+        <div class="why-desc">Никаких скрытых комиссий — вы сразу видите итоговую сумму до совершения перевода.</div>
+      </div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🔒</div>
+      <div>
+        <div class="why-title">Безопасность</div>
+        <div class="why-desc">Работаем только через проверенные каналы и соблюдаем полную конфиденциальность данных.</div>
+      </div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">💬</div>
+      <div>
+        <div class="why-title">Поддержка 24/7</div>
+        <div class="why-desc">Если что-то непонятно — объясним. Без формальностей и автоответчиков. Живые люди.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHO -->
+<div class="section" style="padding-top:0">
+  <div class="section-tag">Аудитория</div>
+  <div class="section-title">Кому подходит</div>
+  <p class="section-sub">AlipayTop работает для всех, кто связан с Китаем</p>
+  <div class="who-grid">
+    <div class="who-item"><span class="wi">🛍</span> Тем, кто покупает на Taobao / 1688</div>
+    <div class="who-item"><span class="wi">🏭</span> Тем, кто работает с китайскими поставщиками</div>
+    <div class="who-item"><span class="wi">🌏</span> Тем, кто живёт или ведёт дела с Китаем</div>
+    <div class="who-item"><span class="wi">📱</span> Тем, кому нужен стабильный доступ к Alipay</div>
+  </div>
+</div>
+
+<!-- CTA BOTTOM -->
+<div class="cta-block">
+  <h2>Готовы пополнить Alipay?</h2>
+  <p>Напишите нам прямо сейчас — ответим за несколько минут и поможем с любым вопросом.</p>
+  <a href="https://t.me/AlipayExOrientbot" class="btn-white">✈ Написать в Telegram</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-logo">Alipay<span>Top</span></div>
+    <div class="foot-info">
+      Пополнение Alipay для физических и юридических лиц<br>
+      Поддержка 24/7 · hello@alipaytop.com
+    </div>
+    <div style="font-size:.78rem;color:var(--muted)">© 2016–2026 AlipayTop</div>
+  </div>
+</footer>
+
+</body>
+</html>
